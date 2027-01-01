@@ -27,7 +27,7 @@ main:
   - title: "Probing the Ferroelectric Properties of DKDP"
     authors: Shashwat Joglekar, Refia Caliskan
     pdf: assets/files/Ferro1_Resubmit.pdf
-    #talk pdf: 
+    talk pdf: assets/files/Probing_the_Ferroelectric_Properties_of_DKDP.pdf
     notes: PHYS 403 (Modern Experimental Physics)
     #image: ./assets/img/teaser_example.png
 
