@@ -4,12 +4,13 @@ layout: homepage
 
 ## About Me
 
-I am an undergraduate student in Physics (and soon Mathematics) at University of Illinois Urbana Champaign. I also work in the ATLAS HL-ZDC group under Professor Matthias Grosse Perdekamp as a research assistant, and hold the Social Projects VP and Astrotech Committee Lead Positions in Tau Beta Pi Illinois Alpha. My interests include applied and experimental physics, particularly instrumentation, condensed matter physics and nuclear physics as well as areas of materials research. Outside of academics, I also have hobbies ranging from music to photography and am interested in sports and anime.
+I am an undergraduate student in Physics and Mathematics at University of Illinois Urbana Champaign. I also work in the ATLAS HL-ZDC group under Professor Matthias Grosse Perdekamp as a research assistant. I have also recently joined the Pfaff Quantum Circuits group led by Professor Wolfgang Pfaff as a research assistant. I held the Social Projects VP in Tau Beta Pi in 2026 and have continued to hold the Astrotech Committee Lead Positions since 2025. My interests include applied and experimental physics, particularly instrumentation, condensed matter physics, quantum computing, many body quantum systems, and nuclear physics as well as areas of materials research. Outside of academics, I also have hobbies ranging from music to photography and am interested in sports and anime.
 
 ## Research Interests
 
 - **Applied Physics:** Instrumentation, Optics, Experimental Design, Radiation Measurements
 - **Experimental Physics:** Experimental Design, Experimental Evaluation, Data Acquisition, Data Analysis
+- **Quantum Computing and Systems**: Quantum Computing Hardware, Quantum Circuits, Quantum Sensing, Many-body Quantum Systems, Quantum Simulations
 - **Nuclear Physics:** Irradiated Materials, Radiation Hard Materials
 - **High-Energy Physics:** Accelerator Physics, Quark-Gluon Plasma, High-Energy Collisions
 - **Condensed Matter physics:** Radiation Hard Materials, Superconductors, Quantum Materials
