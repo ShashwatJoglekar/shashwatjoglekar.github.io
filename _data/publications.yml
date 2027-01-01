@@ -4,7 +4,7 @@ main:
     authors: <strong>Shashwat Joglekar</strong>, Henry Bonzak, Matthias Grosse Perdekamp
     conference_short: APS DNP 2026
     conference: American Physical Society, Department of Nuclear Physics, Conference Experience for Undergraduates, 2026.
-    #pdf: https://arxiv.org/pdf/2306.00988.pdf
+    poster pdf: assets/files/DNP Poster 2026.pdf
     #code: https://github.com/MrGiovanni/ContinualLearning
     #bibtex: https://bib.yliu.me/MICCAI23.txt
     #image: ./assets/img/teaser_example_2.png
@@ -26,19 +26,22 @@ main:
 
   - title: "Probing the Ferroelectric Properties of DKDP"
     authors: Shashwat Joglekar, Refia Caliskan
-    #pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
+    pdf: assets/files/Ferro1_Resubmit.pdf
+    #talk pdf: 
     notes: PHYS 403 (Modern Experimental Physics)
     #image: ./assets/img/teaser_example.png
 
   - title: "Gamma-Gamma Angular Correlations of Na-22 and Co-60"
     authors: Shashwat Joglekar, Jake Weinberg
-    #pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
+    pdf: assets/files/Gamma_Gamma_Angular_Correlation.pdf
+    talk pdf: assets/files/Gamma-Gamma Angular Correlations of Na-22 and Co-60.pdf
+    talk abstract: assets/files/PHYS403_Final_Orab_Abstract.pdf
     notes: PHYS 403 (Modern Experimental Physics)
     #image: ./assets/img/teaser_example.png
 
   - title: "Temperature Dependence of Helium-II Second Sound"
     authors: Shashwat Joglekar, Refia Caliskan
-    #pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
+    pdf: assets/files/Helium_II_Second_Sound.pdf
     notes: PHYS 403 (Modern Experimental Physics)
     #image: ./assets/img/teaser_example.png
 
