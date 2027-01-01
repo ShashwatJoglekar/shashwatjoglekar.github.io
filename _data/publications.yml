@@ -4,7 +4,7 @@ main:
     authors: <strong>Shashwat Joglekar</strong>, Henry Bonzak, Matthias Grosse Perdekamp
     conference_short: APS DNP 2026
     conference: American Physical Society, Department of Nuclear Physics, Conference Experience for Undergraduates, 2026.
-    poster pdf: assets/files/DNP Poster 2026.pdf
+    pdf: assets/files/DNP Poster 2026.pdf
     #code: https://github.com/MrGiovanni/ContinualLearning
     #bibtex: https://bib.yliu.me/MICCAI23.txt
     #image: ./assets/img/teaser_example_2.png
