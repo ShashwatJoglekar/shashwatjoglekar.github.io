@@ -2,8 +2,8 @@ main:
 
   - title: Radiation Hardness of Haereus Fused-Silica Fibers irradiated at the LHC
     authors: <strong>Shashwat Joglekar</strong>, Henry Bonzak, Matthias Grosse Perdekamp
-    #conference_short: MICCAI
-    #conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
+    conference_short: APS DNP 2026
+    conference: American Physical Society, Department of Nuclear Physics, Conference Experience for Undergraduates, 2026.
     #pdf: https://arxiv.org/pdf/2306.00988.pdf
     #code: https://github.com/MrGiovanni/ContinualLearning
     #bibtex: https://bib.yliu.me/MICCAI23.txt
@@ -12,24 +12,34 @@ main:
 
   - title: "Electron-Positron-Hadronization Modelling"
     authors: Shashwat Joglekar
-    #conference_short: CVPR
-    #conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
     pdf: https://github.com/ShashwatJoglekar/Electron-Positron-Hadronization-Modelling/blob/38dbd7cb012cd0fe6f55b83df1211440128109d5/PHYS%20246%20Honors%20Project%20-%20Shashwat%20Joglekar.pdf
     code: https://github.com/ShashwatJoglekar/Electron-Positron-Hadronization-Modelling
-    #page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     notes: PHYS 246 (Intro to Computational Physics) Honors Project
     #image: ./assets/img/teaser_example.png
 
   - title: "Stimulated Brillouin Scattering"
     authors: Shashwat Joglekar, Mike Wen
-    #conference_short: CVPR
-    #conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
     pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
     code: https://github.com/mikewen2024/SBS-Sims
-    #page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     notes: PHYS 246 (Intro to Computational Physics) Finals Project
+    #image: ./assets/img/teaser_example.png
+
+  - title: "Probing the Ferroelectric Properties of DKDP"
+    authors: Shashwat Joglekar, Refia Caliskan
+    #pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
+    notes: PHYS 403 (Modern Experimental Physics)
+    #image: ./assets/img/teaser_example.png
+
+  - title: "Gamma-Gamma Angular Correlations of Na-22 and Co-60"
+    authors: Shashwat Joglekar, Jake Weinberg
+    #pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
+    notes: PHYS 403 (Modern Experimental Physics)
+    #image: ./assets/img/teaser_example.png
+
+  - title: "Temperature Dependence of Helium-II Second Sound"
+    authors: Shashwat Joglekar, Refia Caliskan
+    #pdf: https://github.com/mikewen2024/SBS-Sims/blob/f67680737a38fd967e9205ad1e94976a9f428457/PHYS%20246%20Final%20Project%20-%20Mike%20W%2C%20Shashwat%20J.pdf
+    notes: PHYS 403 (Modern Experimental Physics)
     #image: ./assets/img/teaser_example.png
 
   - title: "Astrotech Project"
